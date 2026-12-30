@@ -1,6 +1,6 @@
 
 import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/ships_entity.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/domain/remote/ships_service.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/domain/remote/galaxies_service.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/utils/get_it_dependencies_injection.dart';
 
 class ShipsRepository {
