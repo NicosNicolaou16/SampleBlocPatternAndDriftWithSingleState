@@ -6,7 +6,8 @@ class ErrorHandling {
     if (errorMessage != null) {
       return errorMessage;
     } else if (dioException != null && dioException.response != null) {
-      return dioException.response?.data?["data"] ??
+      final data = dioException.response?.data;
+      return (data is Map ? data["data"]?.toString() : null) ??
           dioException.message ??
           "Something went wrong";
     }
