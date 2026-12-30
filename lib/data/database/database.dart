@@ -10,7 +10,7 @@ import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/
 
 part 'database.g.dart';
 
-@DriftDatabase(tables: [Ships, Position, Missions])
+@DriftDatabase(tables: [Galaxies, BlackHole, Planets])
 class AppDb extends _$AppDb {
   AppDb() : super(_openConnection());
 
