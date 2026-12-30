@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/views/ships_screen/ships_screen.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/views/galaxies_screen/galaxies_screen.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
