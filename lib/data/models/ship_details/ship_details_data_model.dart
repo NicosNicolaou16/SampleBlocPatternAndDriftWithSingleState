@@ -1,4 +1,4 @@
-import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/ships_entity.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/galaxies_entity.dart';
 
 class ShipDetailsDataModel {
   final ShipsEntity shipsEntity;

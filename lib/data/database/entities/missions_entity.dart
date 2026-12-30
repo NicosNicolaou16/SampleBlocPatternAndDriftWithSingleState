@@ -1,6 +1,6 @@
 import 'package:drift/drift.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/data/database/database.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/ships_entity.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/galaxies_entity.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/utils/get_it_dependencies_injection.dart';
 
 @UseRowClass(MissionsEntity)

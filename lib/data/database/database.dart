@@ -5,8 +5,8 @@ import 'package:drift/native.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:path/path.dart' as p;
 import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/missions_entity.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/position_entity.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/ships_entity.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/black_hole_entity.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/galaxies_entity.dart';
 
 part 'database.g.dart';
 
