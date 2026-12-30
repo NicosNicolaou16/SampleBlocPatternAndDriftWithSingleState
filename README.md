@@ -46,9 +46,8 @@ An advanced boilerplate project demonstrating the **BLoC architecture** with a *
 
 ## 📡 API Endpoints (Data Source)
 
-This project parses data from the **SpaceX API**:
-- **GitHub:** [r-spacex/SpaceX-API](https://github.com/r-spacex/SpaceX-API)
-- **Documentation:** [SpaceX Postman Docs](https://docs.spacexdata.com/?version=latest)
+This project parses data from the **Space JSON Sample**:
+- **GitHub:** [NicosNicolaou16/space-json-sample](https://github.com/NicosNicolaou16/space-json-sample)
 
 ## ⭐ Stargazers
 
