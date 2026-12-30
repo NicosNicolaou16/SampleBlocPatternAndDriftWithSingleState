@@ -27,8 +27,8 @@ An advanced boilerplate project demonstrating the **BLoC architecture** with a *
 
 ## 🔧 Versioning
 
-- **Flutter SDK:** **3.41.5**
-- **Dart Version:** **3.11.3**
+- **Flutter SDK:** **3.50.4**
+- **Dart Version:** **3.14.4**
 
 ## 📚 References & Tutorials
 
