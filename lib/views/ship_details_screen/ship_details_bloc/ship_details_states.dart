@@ -1,4 +1,4 @@
-import 'package:sampleblocpatternanddriftwithsinglestate/data/models/ship_details/ship_details_data_model.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/models/galaxy_details/galaxy_details_data_model.dart';
 
 enum ShipDetailsStatus {
   initial,

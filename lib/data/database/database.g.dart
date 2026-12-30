@@ -129,7 +129,7 @@ class $ShipsTable extends Ships with TableInfo<$ShipsTable, ShipsEntity> {
   String get aliasedName => _alias ?? actualTableName;
   @override
   String get actualTableName => $name;
-  static const String $name = 'ships';
+  static const String $name = 'galaxies';
   @override
   VerificationContext validateIntegrity(Insertable<ShipsEntity> instance,
       {bool isInserting = false}) {
@@ -522,7 +522,7 @@ class $PositionTable extends Position
       type: DriftSqlType.string,
       requiredDuringInsert: true,
       defaultConstraints:
-          GeneratedColumn.constraintIsAlways('REFERENCES ships (id)'));
+          GeneratedColumn.constraintIsAlways('REFERENCES galaxies (id)'));
   @override
   List<GeneratedColumn> get $columns => [id, latitude, longitude, shipId];
   @override
@@ -682,7 +682,7 @@ class $MissionsTable extends Missions
       type: DriftSqlType.string,
       requiredDuringInsert: true,
       defaultConstraints:
-          GeneratedColumn.constraintIsAlways('REFERENCES ships (id)'));
+          GeneratedColumn.constraintIsAlways('REFERENCES galaxies (id)'));
   @override
   List<GeneratedColumn> get $columns => [id, name, flight, shipId];
   @override

@@ -1,7 +1,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/data/models/ship_details/ship_details_data_model.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/models/galaxy_details/galaxy_details_data_model.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/utils/alerts_dialog/alerts_dialog.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/utils/get_it_dependencies_injection.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/views/ship_details_screen/ship_details_bloc/ship_details_bloc.dart';

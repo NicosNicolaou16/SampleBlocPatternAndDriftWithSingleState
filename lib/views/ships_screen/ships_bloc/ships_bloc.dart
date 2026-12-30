@@ -1,6 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/data/database/entities/galaxies_entity.dart';
-import 'package:sampleblocpatternanddriftwithsinglestate/data/models/ships/ships_data_model.dart';
+import 'package:sampleblocpatternanddriftwithsinglestate/data/models/galaxies/galaxies.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/data/repositories/galaxies_repository.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/utils/error_handling.dart';
 import 'package:sampleblocpatternanddriftwithsinglestate/utils/get_it_dependencies_injection.dart';
